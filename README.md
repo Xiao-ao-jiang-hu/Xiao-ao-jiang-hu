@@ -45,27 +45,27 @@
 🕑 Time Zone: Asia/Shanghai
 
 💬 Programming Languages:
-Other                    367 hrs 27 mins    ███████████████░░░░░░░░░░   60.04 %
-Python                   119 hrs 29 mins    █████░░░░░░░░░░░░░░░░░░░░   19.52 %
-Markdown                 67 hrs 57 mins     ███░░░░░░░░░░░░░░░░░░░░░░   11.10 %
-Go                       12 hrs 35 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   2.06 %
-Bash                     10 hrs 35 mins     ░░░░░░░░░░░░░░░░░░░░░░░░░   1.73 %
+Other                    402 hrs 57 mins    ███████████████░░░░░░░░░░   59.12 %
+Python                   145 hrs 25 mins    █████░░░░░░░░░░░░░░░░░░░░   21.34 %
+Markdown                 73 hrs 7 mins      ███░░░░░░░░░░░░░░░░░░░░░░   10.73 %
+Go                       15 hrs 7 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   2.22 %
+Bash                     10 hrs 14 mins     ░░░░░░░░░░░░░░░░░░░░░░░░░   1.50 %
 
 🔥 Editors:
-Antigravity Desktop      287 hrs 0 mins     ████████████░░░░░░░░░░░░░   46.89 %
-Codex Vscode             152 hrs 18 mins    ██████░░░░░░░░░░░░░░░░░░░   24.89 %
-Claude Code              121 hrs 5 mins     █████░░░░░░░░░░░░░░░░░░░░   19.79 %
-VS Code                  35 hrs 58 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   5.88 %
-Codex Exec               15 hrs 6 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   2.47 %
+Antigravity Desktop      281 hrs 32 mins    ██████████░░░░░░░░░░░░░░░   41.31 %
+Codex Vscode             153 hrs 4 mins     ██████░░░░░░░░░░░░░░░░░░░   22.46 %
+Claude Code              118 hrs 3 mins     ████░░░░░░░░░░░░░░░░░░░░░   17.32 %
+Antigravity              100 hrs 13 mins    ████░░░░░░░░░░░░░░░░░░░░░   14.71 %
+VS Code                  15 hrs 59 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   2.35 %
 
 💻 Operating Systems:
-Linux                    598 hrs 41 mins    ████████████████████████░   97.82 %
-Mac                      10 hrs 14 mins     ░░░░░░░░░░░░░░░░░░░░░░░░░   1.67 %
-Windows                  3 hrs 5 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   0.51 %
+Linux                    670 hrs 46 mins    █████████████████████████   98.42 %
+Mac                      7 hrs 41 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   1.13 %
+Windows                  3 hrs 5 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   0.45 %
 ```
 
-Range: 2026-11-15 -> 2026-12-14
-Last 30 days total: 612 hrs 1 mins
+Range: 2026-11-16 -> 2026-12-15
+Last 30 days total: 681 hrs 33 mins
 <!-- WAKATIME:END -->
 
 ### 🧰 Tech Stack
