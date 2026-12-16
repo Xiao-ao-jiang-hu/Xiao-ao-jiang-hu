@@ -29,11 +29,11 @@
 ### 📃 Recent Posts
 
 <!-- BLOG:START -->
-- **2026-12-15** - [组合数学第七章作业](https://blog.xiaoaojianghu.fun/posts/e30a1b60.html)
-- **2026-11-27** - [组合数学第六章作业](https://blog.xiaoaojianghu.fun/posts/cac56277.html)
-- **2026-11-27** - [Lec 3.3 群作用、典型群例、标准分解与同构定理](https://blog.xiaoaojianghu.fun/posts/b00181c6.html)
-- **2026-11-22** - [组合数学第四章作业](https://blog.xiaoaojianghu.fun/posts/53a87fc5.html)
-- **2026-11-20** - [Lec 3.2 群、群范畴、阶与循环群](https://blog.xiaoaojianghu.fun/posts/26ce6ed0.html)
+- **2026-12-16** - [组合数学 Ch 9 线性规划与单纯形法](https://blog.xiaoaojianghu.fun/posts/ca260009.html)
+- **2026-12-16** - [组合数学 Ch 8 群作用与 Pólya 定理](https://blog.xiaoaojianghu.fun/posts/ca260008.html)
+- **2026-12-16** - [组合数学 Ch 7 容斥原理与 Möbius 反演](https://blog.xiaoaojianghu.fun/posts/ca260007.html)
+- **2026-12-16** - [组合数学 Ch 6 Catalan 数与 Stirling 数](https://blog.xiaoaojianghu.fun/posts/ca260006.html)
+- **2026-12-16** - [组合数学 Ch 5 递推关系](https://blog.xiaoaojianghu.fun/posts/ca260005.html)
 <!-- BLOG:END -->
 
 ### 📊 WakaTime
@@ -45,27 +45,27 @@
 🕑 Time Zone: Asia/Shanghai
 
 💬 Programming Languages:
-Other                    410 hrs 36 mins    ███████████████░░░░░░░░░░   60.74 %
-Python                   144 hrs 23 mins    █████░░░░░░░░░░░░░░░░░░░░   21.36 %
-Markdown                 65 hrs 28 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   9.69 %
-Go                       15 hrs 7 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   2.24 %
-Bash                     9 hrs 29 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   1.40 %
+Other                    414 hrs 48 mins    ███████████████░░░░░░░░░░   60.62 %
+Python                   146 hrs 58 mins    █████░░░░░░░░░░░░░░░░░░░░   21.48 %
+Markdown                 65 hrs 42 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   9.60 %
+Go                       15 hrs 7 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   2.21 %
+Bash                     9 hrs 29 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   1.39 %
 
 🔥 Editors:
-Antigravity Desktop      299 hrs 42 mins    ███████████░░░░░░░░░░░░░░   44.33 %
-Codex Vscode             146 hrs 42 mins    █████░░░░░░░░░░░░░░░░░░░░   21.70 %
-Claude Code              112 hrs 47 mins    ████░░░░░░░░░░░░░░░░░░░░░   16.69 %
-Antigravity              100 hrs 17 mins    ████░░░░░░░░░░░░░░░░░░░░░   14.84 %
-Codex Exec               12 hrs 18 mins     ░░░░░░░░░░░░░░░░░░░░░░░░░   1.82 %
+Antigravity Desktop      307 hrs 10 mins    ███████████░░░░░░░░░░░░░░   44.89 %
+Codex Vscode             147 hrs 8 mins     █████░░░░░░░░░░░░░░░░░░░░   21.50 %
+Claude Code              112 hrs 47 mins    ████░░░░░░░░░░░░░░░░░░░░░   16.48 %
+Antigravity              100 hrs 21 mins    ████░░░░░░░░░░░░░░░░░░░░░   14.67 %
+Codex Exec               12 hrs 39 mins     ░░░░░░░░░░░░░░░░░░░░░░░░░   1.85 %
 
 💻 Operating Systems:
-Linux                    665 hrs 51 mins    █████████████████████████   98.50 %
-Mac                      7 hrs 4 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   1.05 %
-Windows                  3 hrs 5 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   0.46 %
+Linux                    673 hrs 44 mins    █████████████████████████   98.45 %
+Mac                      7 hrs 30 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   1.10 %
+Windows                  3 hrs 5 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   0.45 %
 ```
 
 Range: 2026-11-17 -> 2026-12-16
-Last 30 days total: 676 hrs 1 mins
+Last 30 days total: 684 hrs 20 mins
 <!-- WAKATIME:END -->
 
 ### 🧰 Tech Stack
