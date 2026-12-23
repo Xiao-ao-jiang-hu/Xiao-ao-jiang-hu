@@ -45,26 +45,26 @@
 🕑 Time Zone: Asia/Shanghai
 
 💬 Programming Languages:
-Other                    476 hrs 54 mins    █████████████████░░░░░░░░   69.34 %
-Python                   116 hrs 32 mins    ████░░░░░░░░░░░░░░░░░░░░░   16.94 %
-Markdown                 47 hrs 16 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   6.87 %
-Go                       13 hrs 35 mins     ░░░░░░░░░░░░░░░░░░░░░░░░░   1.98 %
-OASv2-json               4 hrs 33 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   0.66 %
+Other                    467 hrs 43 mins    █████████████████░░░░░░░░   68.00 %
+Python                   127 hrs 29 mins    █████░░░░░░░░░░░░░░░░░░░░   18.54 %
+Markdown                 44 hrs 57 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   6.54 %
+Go                       13 hrs 0 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   1.89 %
+OASv2-json               7 hrs 20 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   1.07 %
 
 🔥 Editors:
-Antigravity Desktop      385 hrs 0 mins     ██████████████░░░░░░░░░░░   55.97 %
-Codex Vscode             102 hrs 57 mins    ████░░░░░░░░░░░░░░░░░░░░░   14.97 %
-Antigravity              100 hrs 40 mins    ████░░░░░░░░░░░░░░░░░░░░░   14.64 %
-Claude Code              82 hrs 18 mins     ███░░░░░░░░░░░░░░░░░░░░░░   11.97 %
-Codex Exec               12 hrs 46 mins     ░░░░░░░░░░░░░░░░░░░░░░░░░   1.86 %
+Antigravity Desktop      408 hrs 14 mins    ███████████████░░░░░░░░░░   59.35 %
+Antigravity              100 hrs 47 mins    ████░░░░░░░░░░░░░░░░░░░░░   14.65 %
+Codex Vscode             95 hrs 28 mins     ███░░░░░░░░░░░░░░░░░░░░░░   13.88 %
+Claude Code              66 hrs 13 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   9.63 %
+Codex Exec               12 hrs 56 mins     ░░░░░░░░░░░░░░░░░░░░░░░░░   1.88 %
 
 💻 Operating Systems:
-Linux                    677 hrs 52 mins    █████████████████████████   98.55 %
-Mac                      6 hrs 50 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   0.99 %
+Linux                    677 hrs 40 mins    █████████████████████████   98.53 %
+Mac                      7 hrs 2 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   1.02 %
 Windows                  3 hrs 5 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   0.45 %
 ```
 
-Range: 2026-11-23 -> 2026-12-22
+Range: 2026-11-24 -> 2026-12-23
 Last 30 days total: 687 hrs 49 mins
 <!-- WAKATIME:END -->
 
