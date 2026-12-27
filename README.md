@@ -45,27 +45,27 @@
 🕑 Time Zone: Asia/Shanghai
 
 💬 Programming Languages:
-Other                    476 hrs 17 mins    █████████████████░░░░░░░░   68.93 %
-Python                   124 hrs 54 mins    █████░░░░░░░░░░░░░░░░░░░░   18.08 %
-Markdown                 38 hrs 31 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   5.58 %
-OASv2-json               17 hrs 19 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   2.51 %
+Other                    479 hrs 40 mins    █████████████████░░░░░░░░   69.32 %
+Python                   125 hrs 14 mins    █████░░░░░░░░░░░░░░░░░░░░   18.10 %
+Markdown                 38 hrs 1 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   5.49 %
+OASv2-json               18 hrs 0 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   2.60 %
 Go                       5 hrs 19 mins      ░░░░░░░░░░░░░░░░░░░░░░░░░   0.77 %
 
 🔥 Editors:
-Antigravity Desktop      470 hrs 17 mins    █████████████████░░░░░░░░   68.06 %
-Antigravity              100 hrs 57 mins    ████░░░░░░░░░░░░░░░░░░░░░   14.61 %
-Codex Vscode             68 hrs 8 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   9.86 %
-Claude Code              32 hrs 18 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   4.68 %
-Codex Exec               15 hrs 0 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   2.17 %
+Antigravity Desktop      486 hrs 57 mins    ██████████████████░░░░░░░   70.37 %
+Antigravity              100 hrs 54 mins    ████░░░░░░░░░░░░░░░░░░░░░   14.58 %
+Codex Vscode             61 hrs 28 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   8.88 %
+Claude Code              21 hrs 55 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   3.17 %
+Codex Exec               17 hrs 25 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   2.52 %
 
 💻 Operating Systems:
-Linux                    675 hrs 12 mins    ████████████████████████░   97.71 %
-Mac                      12 hrs 44 mins     ░░░░░░░░░░░░░░░░░░░░░░░░░   1.84 %
-Windows                  3 hrs 2 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   0.44 %
+Linux                    674 hrs 2 mins     ████████████████████████░   97.40 %
+Mac                      17 hrs 28 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   2.52 %
+Windows                  30 mins 20 secs    ░░░░░░░░░░░░░░░░░░░░░░░░░   0.07 %
 ```
 
-Range: 2026-11-27 -> 2026-12-26
-Last 30 days total: 691 hrs 0 mins
+Range: 2026-11-28 -> 2026-12-27
+Last 30 days total: 692 hrs 1 mins
 <!-- WAKATIME:END -->
 
 ### 🧰 Tech Stack
