@@ -45,25 +45,25 @@
 🕑 Time Zone: Asia/Shanghai
 
 💬 Programming Languages:
-Other                    471 hrs 5 mins     █████████████████░░░░░░░░   67.01 %
-Python                   145 hrs 47 mins    █████░░░░░░░░░░░░░░░░░░░░   20.74 %
-Markdown                 28 hrs 26 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   4.04 %
+Other                    450 hrs 21 mins    ████████████████░░░░░░░░░   64.06 %
+Python                   156 hrs 10 mins    ██████░░░░░░░░░░░░░░░░░░░   22.22 %
+Markdown                 34 hrs 10 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   4.86 %
 OASv2-json               18 hrs 1 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   2.56 %
-TeX                      14 hrs 59 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   2.13 %
+TeX                      16 hrs 29 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   2.35 %
 
 🔥 Editors:
-Antigravity Desktop      528 hrs 4 mins     ███████████████████░░░░░░   75.12 %
-Antigravity              91 hrs 38 mins     ███░░░░░░░░░░░░░░░░░░░░░░   13.04 %
-Codex Vscode             62 hrs 50 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   8.94 %
-Codex Exec               19 hrs 1 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   2.71 %
+Antigravity Desktop      526 hrs 36 mins    ███████████████████░░░░░░   74.91 %
+Antigravity              87 hrs 37 mins     ███░░░░░░░░░░░░░░░░░░░░░░   12.47 %
+Codex Vscode             63 hrs 55 mins     ██░░░░░░░░░░░░░░░░░░░░░░░   9.09 %
+Codex Exec               23 hrs 24 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   3.33 %
 Codex                    1 hrs 1 mins       ░░░░░░░░░░░░░░░░░░░░░░░░░   0.15 %
 
 💻 Operating Systems:
-Linux                    682 hrs 42 mins    ████████████████████████░   97.12 %
-Mac                      20 hrs 15 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   2.88 %
+Linux                    682 hrs 9 mins     ████████████████████████░   97.04 %
+Mac                      20 hrs 48 mins     █░░░░░░░░░░░░░░░░░░░░░░░░   2.96 %
 ```
 
-Range: 2026-12-02 -> 2026-12-31
+Range: 2026-12-03 -> 2027-01-01
 Last 30 days total: 702 hrs 58 mins
 <!-- WAKATIME:END -->
 
